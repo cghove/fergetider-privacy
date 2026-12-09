@@ -50,6 +50,11 @@
         <p>Entur AS ist für seine eigenen API-Protokolle verantwortlich. Laut Entur werden IP-Adressen, Anfragepfade und die App-Kennung für Betrieb, Kapazitätsplanung, Sicherheit und Missbrauchsprävention auf Grundlage berechtigter Interessen protokolliert. Die Protokolle werden 14 Monate aufbewahrt, bei Sicherheits- oder Vorfalluntersuchungen gegebenenfalls länger. Die Bedingungen nennen keine gesonderte Speicherdauer für Suchtext oder Koordinaten in Anfragen. <a href="https://developer.entur.no/terms-of-service">Entur API</a> · <a href="https://om.entur.no/personvern/">Entur · Personvern</a></p>
       </section>
       <section>
+        <h2>AIS-Daten von BarentsWatch</h2>
+        <p>Die App sendet OAuth-Anfragen und HTTP-GET-Anfragen für AIS-Daten direkt vom Gerät an BarentsWatch. BarentsWatch erhält die IP-Adresse und Standard-HTTP-Header.</p>
+        <p>Die Anfragen enthalten keine Schiffskennungen (MMSI), geografischen Begrenzungsrahmen (bbox), GPS-Position oder eindeutigen Gerätekennungen. Die App ordnet die AIS-Daten den Schiffen lokal auf dem Gerät zu.</p>
+      </section>
+      <section>
         <h2>Karten</h2>
         <p>Über osmdroid lädt die App Kartenkacheln von der OpenStreetMap Foundation. Der Server erhält Ihre IP-Adresse, die App-Kennung und die angeforderten Kacheln. Diese zeigen das dargestellte Gebiet, auch wenn die Karte auf Ihren Standort zentriert ist. Die OpenStreetMap Foundation kann technische Protokolle für Betrieb, Sicherheit und Planung nutzen. <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation · Privacy</a> · <a href="https://operations.osmfoundation.org/policies/tiles/">Tile Usage Policy</a></p>
       </section>

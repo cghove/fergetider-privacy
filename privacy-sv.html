@@ -50,6 +50,11 @@
         <p>Entur AS är personuppgiftsansvarigt för sina egna API-loggar. Entur uppger att IP-adress, anropssökväg och appidentifierare loggas för drift, kapacitetsplanering, säkerhet och skydd mot missbruk med stöd av berättigat intresse. Loggarna sparas i 14 månader och kan sparas längre vid säkerhets- eller incidentutredningar. Villkoren anger ingen separat lagringstid för söktext eller koordinater i anrop. <a href="https://developer.entur.no/terms-of-service">Entur API</a> · <a href="https://om.entur.no/personvern/">Entur · Personvern</a></p>
       </section>
       <section>
+        <h2>AIS-data från BarentsWatch</h2>
+        <p>Appen skickar OAuth-förfrågningar och HTTP GET-förfrågningar om AIS-data direkt från enheten till BarentsWatch. BarentsWatch tar emot IP-adressen och vanliga HTTP-huvuden.</p>
+        <p>Förfrågningarna saknar fartygsidentifierare (MMSI), avgränsningsrutor (bbox), GPS-position och unika enhetsidentifierare. Appen kopplar AIS-data till fartyg lokalt på enheten.</p>
+      </section>
+      <section>
         <h2>Kartor</h2>
         <p>Appen hämtar kartplattor från OpenStreetMap Foundation genom osmdroid. Servern tar emot IP-adressen, appidentifieraren och information om vilka plattor som begärs. Plattorna visar vilket område kartan täcker, även när den är centrerad kring dig. OpenStreetMap Foundation kan använda tekniska loggar för drift, säkerhet och planering. <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation · Privacy</a> · <a href="https://operations.osmfoundation.org/policies/tiles/">Tile Usage Policy</a></p>
       </section>

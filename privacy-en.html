@@ -50,6 +50,11 @@
         <p>Entur AS is the controller for its own API logs. Entur says it logs IP addresses, request paths and the app identifier for operations, capacity planning, security and abuse prevention, based on legitimate interests. It retains these logs for 14 months, with longer retention possible for security or incident investigations. Its terms give no separate retention period for search text or coordinates in requests. <a href="https://developer.entur.no/terms-of-service">Entur API</a> · <a href="https://om.entur.no/personvern/">Entur · Personvern</a></p>
       </section>
       <section>
+        <h2>AIS data from BarentsWatch</h2>
+        <p>The app sends OAuth requests and HTTP GET requests for AIS data directly from the device to BarentsWatch. BarentsWatch receives the IP address and standard HTTP headers.</p>
+        <p>The requests do not include vessel identifiers (MMSI), bounding boxes (bbox), GPS location or unique device identifiers. The app matches AIS data to vessels locally on the device.</p>
+      </section>
+      <section>
         <h2>Maps</h2>
         <p>The app requests map tiles from the OpenStreetMap Foundation through osmdroid. The server receives your IP address, the app identifier and the tiles requested. The tiles reveal the displayed area, including when the map is centred on you. The OpenStreetMap Foundation may use technical logs for operations, security and planning. <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation · Privacy</a> · <a href="https://operations.osmfoundation.org/policies/tiles/">Tile Usage Policy</a></p>
       </section>

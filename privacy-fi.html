@@ -50,6 +50,11 @@
         <p>Entur AS on omien API-lokiensa rekisterinpitäjä. Enturin mukaan se kirjaa IP-osoitteet, pyyntöpolut ja sovellustunnisteen toimintaa, kapasiteetin suunnittelua, turvallisuutta ja väärinkäytösten ehkäisyä varten oikeutetun edun perusteella. Lokeja säilytetään 14 kuukautta ja tarvittaessa pidempään turvallisuus- tai poikkeamatutkinnassa. Ehdoissa ei ilmoiteta erillistä säilytysaikaa pyyntöjen hakutekstille tai koordinaateille. <a href="https://developer.entur.no/terms-of-service">Entur API</a> · <a href="https://om.entur.no/personvern/">Entur · Personvern</a></p>
       </section>
       <section>
+        <h2>BarentsWatchin AIS-tiedot</h2>
+        <p>Sovellus lähettää OAuth-pyynnöt ja AIS-tietojen HTTP GET -pyynnöt suoraan laitteelta BarentsWatchille. BarentsWatch saa IP-osoitteen ja tavanomaiset HTTP-otsakkeet.</p>
+        <p>Pyynnöt eivät sisällä alusten tunnisteita (MMSI), maantieteellisiä rajauslaatikoita (bbox), GPS-sijaintia tai yksilöllisiä laitetunnisteita. Sovellus yhdistää AIS-tiedot aluksiin paikallisesti laitteella.</p>
+      </section>
+      <section>
         <h2>Kartat</h2>
         <p>Sovellus hakee karttatiilet OpenStreetMap Foundationilta osmdroidin kautta. Palvelin saa IP-osoitteesi, sovellustunnisteen ja tiedon pyydetyistä tiilistä. Tiilet osoittavat näkyvän alueen myös silloin, kun kartta on keskitetty sijaintiisi. OpenStreetMap Foundation voi käyttää teknisiä lokeja toimintaa, turvallisuutta ja suunnittelua varten. <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation · Privacy</a> · <a href="https://operations.osmfoundation.org/policies/tiles/">Tile Usage Policy</a></p>
       </section>

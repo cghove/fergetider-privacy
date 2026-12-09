@@ -50,6 +50,11 @@
         <p>Entur AS jest administratorem własnych dzienników API. Według Entur rejestruje adres IP, ścieżkę żądania i identyfikator aplikacji w celu zapewnienia działania usług, planowania wydajności, bezpieczeństwa i zapobiegania nadużyciom na podstawie prawnie uzasadnionego interesu. Dzienniki są przechowywane przez 14 miesięcy, a w przypadku dochodzeń dotyczących bezpieczeństwa lub incydentów mogą być przechowywane dłużej. Warunki nie określają odrębnego okresu przechowywania tekstu wyszukiwania ani współrzędnych w żądaniach. <a href="https://developer.entur.no/terms-of-service">Entur API</a> · <a href="https://om.entur.no/personvern/">Entur · Personvern</a></p>
       </section>
       <section>
+        <h2>Dane AIS z BarentsWatch</h2>
+        <p>Aplikacja wysyła żądania OAuth i żądania HTTP GET o dane AIS bezpośrednio z urządzenia do BarentsWatch. BarentsWatch otrzymuje adres IP i standardowe nagłówki HTTP.</p>
+        <p>Żądania nie zawierają identyfikatorów statków (MMSI), prostokątów ograniczających obszar (bbox), lokalizacji GPS ani unikatowych identyfikatorów urządzenia. Aplikacja dopasowuje dane AIS do statków lokalnie na urządzeniu.</p>
+      </section>
+      <section>
         <h2>Mapy</h2>
         <p>Aplikacja pobiera kafelki mapy z OpenStreetMap Foundation za pośrednictwem osmdroid. Serwer otrzymuje adres IP, identyfikator aplikacji i informacje o żądanych kafelkach. Wskazują one wyświetlany obszar, również gdy mapa jest wyśrodkowana na Twojej lokalizacji. OpenStreetMap Foundation może wykorzystywać dzienniki techniczne do obsługi, zabezpieczania i planowania usług. <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation · Privacy</a> · <a href="https://operations.osmfoundation.org/policies/tiles/">Tile Usage Policy</a></p>
       </section>
